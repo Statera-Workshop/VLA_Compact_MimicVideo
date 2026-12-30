@@ -1,0 +1,17 @@
+{
+ "name": "rob4_mimicvideo",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.491,
+ "chance": 0.8008,
+ "first10_loss": 0.88181,
+ "last10_loss": 0.32819,
+ "gpu_h": 0.171,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 11:28",
+ "notes": "mimic-video (2025): flow-matching video backbone stopped at a high noise level, a flow-matching action decoder reads its hidden states; open loop, normalised actions; 20.4 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 5.3 GiB; seed 777"
+}
